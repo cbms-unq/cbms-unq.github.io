@@ -9,16 +9,5 @@
     "resumen_es": "Un proyecto de innovación del Laboratorio de Bioquímica y Biología del Suelo (LBBS) recibió un premio recientemente, destacando el trabajo de transferencia e innovación del laboratorio dentro del CBMS.",
     "resumen_en": "An innovation project from the Laboratory of Soil Biochemistry and Biology (LBBS) recently received an award, highlighting the laboratory's innovation work within CBMS.",
     "enlace_url": null
-  },
-  {
-    "id": 99,
-    "tipo": "Noticia",
-    "titulo_es": "Prueba de publicación CBMS",
-    "titulo_en": "Publication trial",
-    "fecha": "2026-12-07",
-    "fecha_expiracion": null,
-    "resumen_es": "Verificación del sistema de carga",
-    "resumen_en": "Verifying upload system",
-    "enlace_url": null
   }
 ]
