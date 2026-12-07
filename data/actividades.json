@@ -1,5 +1,16 @@
 [
   {
+    "id": 2,
+    "tipo": "Jornada",
+    "titulo_es": "Prueba",
+    "titulo_en": "Trial",
+    "fecha": "2012-12-10",
+    "horario_lugar": "CBMS-UNQ",
+    "resumen_es": "Prueba",
+    "resumen_en": "Trial",
+    "enlace_url": null
+  },
+  {
     "id": 1,
     "tipo": "Seminario",
     "titulo_es": "Seminarios mensuales del CBMS",
