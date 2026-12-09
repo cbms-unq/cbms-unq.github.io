@@ -171,7 +171,9 @@
 
   async function fetchJsonArray(path) {
     try {
-      const resp = await fetch(path);
+      const separator = path.includes('?') ? '&' : '?';
+      const freshUrl = `${path}${separator}v=${Date.now()}`;
+      const resp = await fetch(freshUrl, { cache: 'no-store' });
       if (resp.ok) {
         return await resp.json();
       }
